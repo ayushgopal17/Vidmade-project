@@ -1,9 +1,9 @@
-import {Button} from "./components/ui/button"
+import {Button} from "../components/ui/button"
 
 export function Appbar() {
     return <div>
         <div className="bg-black text-white flex justify-between">
-    <div className="p-4 text-xl">
+    <div className="p-3 text-3xl ">
      VidMade
      </div>
      <div className="flex">
