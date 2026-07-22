@@ -1,11 +1,16 @@
 import express from "express";
 import { prisma } from "./db";
-const app=express();
-import  {CreateUserSchema} from "./types"
 
+import  {CreateUserSchema} from "./types"
+import cors from "cors"
+
+
+const app=express();
 app.use(express.json());
 
-app.post("/app/v1/signup", async (req,res)=>{
+app.use(cors());
+
+app.post("/api/v1/signup", async (req,res)=>{
 const {success,data}= CreateUserSchema.safeParse(req.body);
 
 if(!success){
